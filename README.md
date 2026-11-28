@@ -79,7 +79,8 @@
 │   └── pwd/
 │       └── auto.php            # ★新增 设备授权 / 免密解锁接口
 ├── sql/
-│   └── migration_auth.sql      # 授权链接与设备两张表
+│   ├── migration_auth.sql          # 授权链接与设备两张表
+│   └── default_theme_baisu-wx.sql # 把默认主题切到 baisu-wx（本包适配的主题）
 └── docs/
     ├── 修改清单.md              # 每个文件改了什么
     ├── 部署说明.md              # 从零部署 / 升级步骤
@@ -92,7 +93,13 @@
 
 1. 先按官方文档安装 **LyLme Spage**，并启用 `baisu` 系列主题；
 2. 把 `files/` 下的目录**按原路径覆盖**到站点根目录；
-3. 导入 `sql/migration_auth.sql`（建两张授权表，并写入一条示例授权链接）；
+3. 导入数据表与主题设置（顺序无所谓，都可重复执行）：
+   ```bash
+   mysql -u <用户> -p <库名> < sql/migration_auth.sql
+   mysql -u <用户> -p <库名> < sql/default_theme_baisu-wx.sql
+   ```
+   - `migration_auth.sql`：建授权链接 / 设备两张表，并写入一条示例授权链接；
+   - `default_theme_baisu-wx.sql`：把 `template` 改成 `baisu-wx`（**不执行的话前台改动不会生效**），主题配置行缺失时补一份中性默认值；
 4. 复制 `files/include/owner_key.php.example` 为 `include/owner_key.php`，把里面的占位串换成 32 位随机值：
    ```bash
    php -r "echo bin2hex(random_bytes(16));"
