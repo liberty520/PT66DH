@@ -18,6 +18,7 @@ assets/img/*.png
 # 数据库与备份
 *.sql
 !sql/migration_auth.sql
+!sql/default_theme_baisu-wx.sql
 *.tar.gz
 *.zip
 *.bak
