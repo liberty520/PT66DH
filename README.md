@@ -1,4 +1,4 @@
-# Nav Custom · 导航站二次开发包
+# PT66DH Nav Custom · 导航站二次开发包
 
 基于开源导航程序 **[LyLme Spage（六零导航页）](https://github.com/LyLme/lylme_spage)** 的二次开发集合，配套 **baisu 微信绿主题**。
 以「覆盖式补丁 + 新增模块」的方式发布：先安装原版程序，再把本仓库 `files/` 下的文件覆盖到站点根目录即可。
