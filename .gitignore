@@ -1,0 +1,29 @@
+# 站点私有配置
+config.php
+include/owner_key.php
+include/config.php
+
+# 日志与缓存
+*.log
+logs/
+admin/log.txt
+cache/
+
+# 上传资源（体积大且属于站点私有内容）
+assets/img/banner/
+assets/img/back*/
+assets/img/*.jpg
+assets/img/*.png
+
+# 数据库与备份
+*.sql
+!sql/migration_auth.sql
+*.tar.gz
+*.zip
+*.bak
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
