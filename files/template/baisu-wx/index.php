@@ -14,7 +14,7 @@
 	<meta name="keywords" content="<?php echo $conf['keywords'] ?>" />
 	<meta name="description" content="<?php echo $conf['description'] ?>" />
 	<link rel="icon" href="<?php echo $conf['logo'] ?>" type="image/x-icon">
-	<link rel="stylesheet" type="text/css" href="<?php echo $templatepath; ?>/css/style.css?v=20261236" />
+	<link rel="stylesheet" type="text/css" href="<?php echo $templatepath; ?>/css/style.css?v=20261240" />
 	<script>
 		/* 夜间模式：尽早应用已保存的主题，避免刷新时闪白 */
 		(function () {
@@ -309,6 +309,7 @@
 			<div class="search-half search-engine">
 				<div class="search-box">
 					<input type="text" class="kw" name="search" id="search" placeholder="请输入搜索内容" autocomplete="off" />
+					<ul id="word" style="display:none"></ul>
 				</div>
 				<div class="search-btnlist">
 					<?php
@@ -345,8 +346,6 @@
 			</div>
 		</div>
 
-		<ul id="word" style="display:none">
-		</ul>
 	</div>
 	<!--搜索 E-->
 
